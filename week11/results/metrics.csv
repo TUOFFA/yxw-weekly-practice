@@ -1,0 +1,9 @@
+configuration,split,f1_class_1,tn,fp,fn,tp
+logistic_p0.5,validation,0.8695652173913043,11,3,0,10
+logistic_p0.3,validation,0.7692307692307693,8,6,0,10
+svm_linear,validation,0.8333333333333334,10,4,0,10
+svm_rbf,validation,0.8333333333333334,10,4,0,10
+knn_raw_k7,validation,0.6,10,4,4,6
+knn_scaled_k7,validation,0.8695652173913043,11,3,0,10
+knn_scaled_k1,validation,0.782608695652174,10,4,1,9
+logistic_p0.5,test,0.6666666666666666,14,1,4,5
