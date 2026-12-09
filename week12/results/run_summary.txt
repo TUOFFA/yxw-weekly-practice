@@ -1,0 +1,31 @@
+Train / validation / test: 71 / 24 / 24
+Train class counts (0, 1): [42, 29]
+Validation class counts (0, 1): [14, 10]
+Row 107: [12.72, 488.0], true class = 0
+
+Decision tree rules
+|--- alcohol <= 12.435
+|   |--- proline <= 505.000
+|   |   |--- class: 0
+|   |--- proline >  505.000
+|   |   |--- class: 0
+|--- alcohol >  12.435
+|   |--- proline <= 412.500
+|   |   |--- class: 0
+|   |--- proline >  412.500
+|   |   |--- class: 1
+Row 107 leaf 6: 27/35 = 0.771429
+
+First boosting tree rules
+|--- alcohol <= 12.435
+|   |--- value: [-1.440]
+|--- alcohol >  12.435
+|   |--- value: [1.250]
+Initial p = 0.408451, score = -0.370374
+Row 107 update = +1.250216, score = -0.245352, p = 0.438968
+
+Model          P(class 1) Pred  F1(val) TN FP FN TP
+Decision tree    0.771429    1 0.833333 10  4  0 10
+GBDT round 1     0.438968    0 0.000000 14  0 10  0
+GBDT round 5     0.489565    0 0.869565 11  3  0 10
+GBDT round 20    0.341321    0 0.869565 11  3  0 10
